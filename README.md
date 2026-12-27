@@ -1,6 +1,6 @@
 # SCARAB V2
 
-**A 300 × 300 × 270 mm CoreXY mechanical printer design with a printable base and optional expansion hardware.** This is a separate printer in the SCARAB family. Use the parts, drawings and dimensions here as one set. The [earlier SCARAB](https://github.com/danyalwg/Scarab) has its own parts list.
+**A 300 × 300 × 270 mm CoreXY mechanical printer design with a printable base and optional expansion hardware.** This is a separate printer in the SCARAB family. Use the parts, drawings and dimensions here as one set. The [SCARAB R1](https://github.com/danyalwg/SCARAB-R1) has its own parts list.
 
 ## Start with the base
 

@@ -1,0 +1,56 @@
+﻿ID,Name,Centre X mm,Centre Y mm,Centre Z mm,Width X,Depth Y,Height Z,STL up direction in CAD,Kit page,STL file
+P0786,Reinforced foot right front,249.0,-234.0,33.0,46.0,46.0,70.0,+Z,21,P0786_Reinforced_foot_right_front.stl
+P0787,Reinforced foot left front,-250.0,-234.0,33.0,44.0,46.0,70.0,+Z,21,P0787_Reinforced_foot_left_front.stl
+P0788,Reinforced foot right rear,250.0,234.0,33.0,44.0,46.0,70.0,+Z,21,P0788_Reinforced_foot_right_rear.stl
+P0789,Reinforced foot left rear,-250.0,234.0,33.0,44.0,46.0,70.0,+Z,21,P0789_Reinforced_foot_left_rear.stl
+P0187,Z guide low right front,235.0,-82.0,59.0,20.0,44.0,20.0,-Z,27,P0187_Z_guide_low_right_front.stl
+P0202,Z guide low left front,-235.0,-86.0,59.0,20.0,44.0,20.0,-Z,27,P0202_Z_guide_low_left_front.stl
+P0217,Z guide low right rear,235.0,86.0,59.0,20.0,44.0,20.0,-Z,27,P0217_Z_guide_low_right_rear.stl
+P0232,Z guide low left rear,-235.0,82.0,59.0,20.0,44.0,20.0,-Z,27,P0232_Z_guide_low_left_rear.stl
+P0292,Z motor cradle right,237.175,0.0,44.5,55.35,74.0,9.0,-Z,30,P0292_Z_motor_cradle_right.stl
+P0293,Z motor cradle left,-237.175,0.0,44.5,55.35,74.0,9.0,-Z,30,P0293_Z_motor_cradle_left.stl
+P0343,Side lift right front,214.02,-84.0,217.5,68.04,44.0,45.0,-Z,37,P0343_Side_lift_right_front.stl
+P0353,Side lift left front,-214.02,-84.0,217.5,68.04,44.0,45.0,-Z,37,P0353_Side_lift_left_front.stl
+P0363,Side lift right rear,214.02,84.0,217.5,68.04,44.0,45.0,-Z,37,P0363_Side_lift_right_rear.stl
+P0373,Side lift left rear,-214.02,84.0,217.5,68.04,44.0,45.0,-Z,37,P0373_Side_lift_left_rear.stl
+P0397,Direct T8 saddle right,203.25,0.0,211.0,84.5,46.0,26.0,+Y,40,P0397_Direct_T8_saddle_right.stl
+P0398,Direct T8 saddle left,-203.25,0.0,211.0,84.5,46.0,26.0,+Y,40,P0398_Direct_T8_saddle_left.stl
+P1200,Glass locator right front,158.0,-141.85,244.0,34.0,53.7,8.0,+Z,49,P1200_Glass_locator_right_front.stl
+P1201,Glass locator left front,-158.0,-141.85,244.0,34.0,53.7,8.0,+Z,49,P1201_Glass_locator_left_front.stl
+P1202,Glass locator right rear,158.0,121.85,244.0,34.0,53.7,8.0,+Z,49,P1202_Glass_locator_right_rear.stl
+P1203,Glass locator left rear,-158.0,121.85,244.0,34.0,53.7,8.0,+Z,49,P1203_Glass_locator_left_rear.stl
+P0192,Split Z guide upper right front,242.575,-84.0,481.5,44.55,42.0,77.0,-Z,61,P0192_Split_Z_guide_upper_right_front.stl
+P0207,Split Z guide upper left front,-242.575,-84.0,481.5,44.55,42.0,77.0,-Z,61,P0207_Split_Z_guide_upper_left_front.stl
+P0222,Split Z guide upper right rear,242.575,84.0,481.5,44.55,42.0,77.0,-Z,61,P0222_Split_Z_guide_upper_right_rear.stl
+P0237,Split Z guide upper left rear,-242.575,84.0,481.5,44.55,42.0,77.0,-Z,61,P0237_Split_Z_guide_upper_left_rear.stl
+P0294,Open 608 saddle right,242.725,0.525,487.9,44.25,30.95,64.2,+Y,64,P0294_Open_608_saddle_right.stl
+P0295,Open 608 saddle left,-242.725,0.525,487.9,44.25,30.95,64.2,+Y,64,P0295_Open_608_saddle_left.stl
+P0646,CoreXY drive left rear,-215.5,228.0,447.0,59.0,44.0,32.0,+Z,68,P0646_CoreXY_drive_left_rear.stl
+P0672,CoreXY drive right rear,215.5,228.0,417.0,59.0,44.0,32.0,+Z,68,P0672_CoreXY_drive_right_rear.stl
+P0666,Front corner left front,-222.5,-233.0,437.1,45.0,32.0,54.2,(+X -Y) / sqrt(2),71,P0666_Front_corner_left_front.stl
+P0692,Front corner right front,222.5,-233.0,437.1,45.0,32.0,54.2,(-X -Y) / sqrt(2),71,P0692_Front_corner_right_front.stl
+P0660,Y support left front,-228.425,-162.5,500.0,72.85,63.0,40.0,+Y,74,P0660_Y_support_left_front.stl
+P0665,Y support left rear,-185.5,227.0,501.0,69.0,44.0,38.0,-Z,74,P0665_Y_support_left_rear.stl
+P0686,Y support right front,228.425,-174.0,500.0,72.85,40.0,40.0,+Y,74,P0686_Y_support_right_front.stl
+P0691,Y support right rear,185.5,227.0,501.0,69.0,44.0,38.0,-Z,74,P0691_Y_support_right_rear.stl
+P0446,XY joint left,-204.0,32.5,449.8,34.0,42.0,85.6,-X,77,P0446_XY_joint_left.stl
+P0455,XY joint right,204.0,32.5,449.8,34.0,42.0,85.6,+X,77,P0455_XY_joint_right.stl
+P0447,LM8UU clamp left,-204.0,35.0,499.0,34.0,28.0,12.0,-Z,81,P0447_LM8UU_clamp_left.stl
+P0456,LM8UU clamp right,204.0,35.0,499.0,34.0,28.0,12.0,-Z,81,P0456_LM8UU_clamp_right.stl
+P0584,latch shuttle,4.829,-1.4,505.106,26.658,10.6,15.119,+Y,85,P0584_latch_shuttle.stl
+P0587,extruder motor plate,-0.0,8.45,489.977,44.2,7.7,59.853,-Y,85,P0587_extruder_motor_plate.stl
+P0588,extruder body,-0.0,-6.25,490.254,55.019,23.7,59.298,+Y,85,P0588_extruder_body.stl
+P0592,MK8 duct,-0.0,-18.0778,430.8532,60.5802,38.4043,66.8036,+Y,85,P0592_MK8_duct.stl
+P0593,MK8 rear,-0.0,-2.75,439.247,40.0,14.5,50.808,-Y,85,P0593_MK8_rear.stl
+P0595,Front carriage,0.0,21.8425,440.5,72.0,34.685,73.0,+Y,85,P0595_Front_carriage.stl
+P0596,Adjustable 3D Touch carrier,-0.2,14.85,443.105,26.3,18.7,7.4,-Z,85,P0596_Adjustable_3D_Touch_carrier.stl
+P0585,guidler,-8.925,-5.901,489.323,12.55,19.6,46.337,+X,99,P0585_guidler.stl
+P0586,latch,-0.558,-1.151,515.673,43.081,11.0,26.461,+Y,99,P0586_latch.stl
+P0589,blower housing front,-0.0,-41.35,490.254,55.019,16.5,59.298,+Y,103,P0589_blower_housing_front.stl
+P0590,hotend fan mount,-0.001,-43.6,435.552,60.58,12.0,66.073,+Y,103,P0590_hotend_fan_mount.stl
+P0591,blower housing rear,-0.0,-25.6,490.254,55.019,15.0,59.298,-Y,103,P0591_blower_housing_rear.stl
+P1082,Rear harness bridge,10.0,42.15,518.45,20.0,56.3,12.9,-Z,106,P1082_Rear_harness_bridge.stl
+P0594,Lower right belt jaw and X bearing cap,18.09,40.5,424.55,35.82,11.0,41.1,-Y,116,P0594_Lower_right_belt_jaw_and_X_bearing_cap.stl
+P0598,Lower left belt jaw and X bearing cap,-18.09,40.5,424.55,35.82,11.0,41.1,-Y,116,P0598_Lower_left_belt_jaw_and_X_bearing_cap.stl
+P0599,Upper left belt jaw and X bearing cap,-18.09,40.5,455.75,35.82,11.0,40.5,-Y,116,P0599_Upper_left_belt_jaw_and_X_bearing_cap.stl
+P0600,Upper right belt jaw and X bearing cap,18.09,40.5,455.75,35.82,11.0,40.5,-Y,116,P0600_Upper_right_belt_jaw_and_X_bearing_cap.stl

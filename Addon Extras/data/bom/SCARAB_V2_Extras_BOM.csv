@@ -1,0 +1,37 @@
+﻿Category,Description,Add only,R1 stock incl spares,Left after both,Notes
+Fasteners / M3,M3 × 30 button head (BHCS),4,15,4,Bay fans 4. Use two diagonally opposite fasteners per fan on the bench before mounting P0785.
+Fasteners / M3,"M3 locknut, 5.5 mm across flats",4,10,4,Bay fans 4. Use two diagonally opposite fasteners per fan on the bench before mounting P0785.
+Fasteners / M5,M5 × 12 button head (BHCS),41,87,2,Deck ledges 8 / Skirts 16 / DIN rails 8 / Chain 4 / Loom 1 / Lower panel hooks 4
+Fasteners / M5,M5 × 10 button head (BHCS),10,87,1,Hatch 6 / DIN rails 4
+Fasteners / M5,"M5 hammer T-nut, 2020 slot 6",51,174,3,Deck ledges 8 / Skirts 16 / Hatch 6 / DIN rails 12 / Chain 4 / Loom 1 / Lower panel hooks 4
+Fasteners / M5,M5 plain flat washer,22,119,41,"DIN rails 16, one above the acrylic and one below the web at all eight stations. Hatch 6."
+Bed / optional fit reference,Under-glass silicone heater with sensor and tail,1,,,"280 x 280 x 1.5 including bond. Confirm glass, retention, heater, wiring, protection and limits before use. Leave cold if unverified."
+V2 / mechanical supplies,Acrylic separator set from 488 x 458 x 3 layout,1,,,Three separate DXFs. Allow spacing and kerf on a larger blank.
+V2 / mechanical supplies,Aluminium perimeter 530 x 500 x 2,1,,,Use revised DXF with foot clearances and four hook slots. Keep all feet installed.
+V2 / mechanical supplies,Aluminium hatch 382 x 448 x 2,1,,,Use DXF. Confirm clearance and bonding separately.
+V2 / mechanical supplies,"35 x 7.5 DIN rail, 440 long",2,,,"Flanges down. Align slots 15, 160, 270 and 420 mm from each front end. Check with the centre DXF before cutting."
+V2 / mechanical supplies,Folded metal PSU saddle,2,,,"2 thick x 14 wide, inside 126, bottom to ear underside 47.5, hole pitch 145, Ø5.7. Match actual bend radii."
+V2 / mechanical supplies,PSU side pads,4,,,1 x 12 x 28. Match installed fit.
+V2 / mechanical supplies,Corner closure pad,4,,,"26 x 26 x 1.5, cut to fit."
+V2 / mechanical supplies,Split guide lip,4,,,Flexible 26 x 54 x 1.35. Keep free of shafts.
+V2 / mechanical supplies,Coupling dust ring,2,,,"Ø24 x 12 split elastomer, clear of Ø14 coupling throughout."
+V2 / mechanical supplies,Closed cell perimeter strip,1,,,"2 m roll, fit 1 x 3 gap."
+V2 / mechanical supplies,Flexible bed cable carrier,1,,,"14 links at 20 pitch, inner 16 x 10, outer width <=25.2. Match end pins and joint rotation >=36.5 degrees."
+V2 / mechanical supplies,Split bed grommet,1,,,"18 OD, interface with acrylic and bed branch."
+V2 / mechanical supplies,External loom extension and cable dressing,1,,,"Continue the base sleeve at 11.6 OD. 560 moving length plus fixed run and service slack. Include lacing, ties, seam tape and edge protection."
+V2 / mechanical supplies,ABS 1.75 mm from base spools,221.06 g,,,"59 STL files produce 64 pieces, including five DIN pairs. Allow for purge and retries."
+V2 / mechanical supplies,PLA 1.75 mm for vented skirts,373.35 g,,,P0778 to P0785 only. Use ABS and reslice if the bay will run hot.
+Bay / fit reference only,Arduino Mega 2560 Rev3,1,,,101.6 x 53.4 PCB
+Bay / fit reference only,RAMPS 1.4,1,,,12 V reference stack
+Bay / fit reference only,Step/dir modules with heatsinks,5,,,"A, B, left and right Z, extruder. Match current and cooling."
+Bay / fit reference only,12 V supply envelope,1,,,"LRS-600-12 reference, 225 x 124 x 41 overall. Confirm terminal cover, positive retention, airflow and heat clearance on actual unit."
+Bay / fit reference only,Finger guard and terminal insulation,1,,,Use matched manufacturer protection. CAD envelope only.
+Bay / fit reference only,Switched fused IEC inlet,1,,,Match left skirt. No voltage or fuse selection in this guide.
+Bay / fit reference only,Fused 5-way distribution,1,,,60 x 70 PCB
+Bay / fit reference only,DC bed switching module,1,,,66 x 66 PCB
+Bay / fit reference only,DC converter,1,,,60 x 60 reference
+Bay / fit reference only,Pi host,1,,,"Optional, nominal 85 x 56"
+Bay / fit reference only,4020 axial intake fan,2,,,"40 x 40 x 20, 32 hole pitch. Verify actual dimensions."
+Bay / fit reference only,Bed thermal cutoff provision,1,,,Envelope only.
+Bay / fit reference only,Bonding points,2,,,Chassis and removable hatch. Reference only.
+Bay / fit reference only,"Conductors, connectors, fusing, earth hardware and terminations",1,,,Project-specific wiring set. Select separately after electrical design. No electrical release.

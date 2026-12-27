@@ -1,0 +1,68 @@
+﻿ID,Name,Centre X mm,Centre Y mm,Centre Z mm,Width X,Depth Y,Height Z,STL up direction in CAD,Kit page,STL file
+P0705,Deck ledge right front,241.5,-167.0,58.75,7.0,24.0,13.5,+X,11,P0705_Deck_ledge_right_front.stl
+P0708,Deck ledge right front,185.0,-226.5,58.75,24.0,7.0,13.5,+Y,11,P0708_Deck_ledge_right_front.stl
+P0711,Deck ledge left front,-241.5,-167.0,58.75,7.0,24.0,13.5,+X,11,P0711_Deck_ledge_left_front.stl
+P0714,Deck ledge left front,-185.0,-226.5,58.75,24.0,7.0,13.5,+Y,11,P0714_Deck_ledge_left_front.stl
+P0717,Deck ledge right rear,241.5,167.0,58.75,7.0,24.0,13.5,+X,11,P0717_Deck_ledge_right_rear.stl
+P0720,Deck ledge right rear,185.0,226.5,58.75,24.0,7.0,13.5,+Y,11,P0720_Deck_ledge_right_rear.stl
+P0723,Deck ledge left rear,-241.5,167.0,58.75,7.0,24.0,13.5,+X,11,P0723_Deck_ledge_left_rear.stl
+P0726,Deck ledge left rear,-185.0,226.5,58.75,24.0,7.0,13.5,+Y,11,P0726_Deck_ledge_left_rear.stl
+P0834,DIN end foot front right,86.0,-218.0,45.25,30.0,24.0,40.5,-X,14,P0834_DIN_end_foot_front_right.stl
+P0837,DIN end foot rear right,86.0,219.5,56.75,30.0,21.0,17.5,-X,14,P0837_DIN_end_foot_rear_right.stl
+P0860,DIN end foot front left,-86.0,-218.0,45.25,30.0,24.0,40.5,+X,14,P0860_DIN_end_foot_front_left.stl
+P0863,DIN end foot rear left,-86.0,219.5,56.75,30.0,21.0,17.5,+X,14,P0863_DIN_end_foot_rear_left.stl
+P0928,5 way distribution | matched DIN pair,-89.0,-10.0,51.0,65.0,75.0,25.2,-Y front / +Y rear,23,P0928_5_way_distribution.stl
+P0950,Bed switch | matched DIN pair,-89.0,83.0,51.0,71.0,71.0,25.2,-Y front / +Y rear,23,P0950_Bed_switch.stl
+P0966,Regulator | matched DIN pair,-89.5,164.0,51.0,62.0,65.0,25.2,-Y front / +Y rear,23,P0966_Regulator.stl
+P0975,Pi | matched DIN pair,88.5,8.0,51.0,62.0,90.0,25.2,-Y front / +Y rear,23,P0975_Pi.stl
+P0987,Mega 2560 | matched DIN pair,88.5,126.0,51.0,62.0,106.6,25.2,-Y front / +Y rear,23,P0987_Mega_2560.stl
+P1112,Rear bed chain travelling shoe,134.0,173.3,243.0,70.0,106.6,46.0,-X,34,P1112_Rear_bed_chain_travelling_shoe.stl
+P1117,Bed chain stationary shoe,235.5,215.95,273.0,57.0,28.1,40.0,-Z,34,P1117_Bed_chain_stationary_shoe.stl
+P1144,Rear bed channel,255.0,224.0,162.5,16.0,12.0,69.0,+Y,37,P1144_Rear_bed_channel.stl
+P1121,Umbilical upper anchor,-195.0,262.5,532.5,32.0,25.0,15.0,-Z,40,P1121_Umbilical_upper_anchor.stl
+P0784,Cross skirt left rear,-122.4,253.5,32.1,244.2,7.0,71.8,-Y,43,P0784_Cross_skirt_left_rear.stl
+P0785,Cross skirt right rear,122.4,253.0,32.1,244.2,8.0,71.8,-Y,43,P0785_Cross_skirt_right_rear.stl
+P1124,Rear harness bushing,-58.0,254.5,24.0,16.8,9.0,16.8,+Y,43,P1124_Rear_harness_bushing.stl
+P1135,Corner loom left front,-218.0,-181.0,80.5,10.0,10.0,24.0,+Y,43,P1135_Corner_loom_left_front.stl
+P1136,Inner slot cap 241 mm left front,-244.5,-240.0,265.5,1.0,9.8,241.0,+X,43,P1136_Inner_slot_cap_241_mm_left_front.stl
+P1138,Corner loom left rear,-218.0,181.0,80.5,10.0,10.0,24.0,+Y,43,P1138_Corner_loom_left_rear.stl
+P1139,Inner slot cap 219 mm left rear,-244.5,240.0,254.5,1.0,9.8,219.0,+X,43,P1139_Inner_slot_cap_219_mm_left_rear.stl
+P1141,Corner loom right rear,218.0,181.0,80.5,10.0,10.0,24.0,+Y,43,P1141_Corner_loom_right_rear.stl
+P1142,Inner slot cap 189 mm right rear,244.5,240.0,239.5,1.0,9.8,189.0,+X,43,P1142_Inner_slot_cap_189_mm_right_rear.stl
+P1174,Toolhead trunk lid,-85.0,30.3,2.0,92.0,26.0,4.0,+Z,46,P1174_Toolhead_trunk_lid.stl
+P1175,Toolhead trunk channel,-85.0,30.3,6.0,92.0,26.0,4.0,-Z,46,P1175_Toolhead_trunk_channel.stl
+P1176,Right motor trunk lid,1.5,205.0,5.5,155.0,9.0,5.0,+Z,46,P1176_Right_motor_trunk_lid.stl
+P1177,Right motor trunk channel,1.5,205.0,10.5,155.0,9.0,5.0,-Z,46,P1177_Right_motor_trunk_channel.stl
+P1178,Rear drive trunk lid,-129.5,205.0,6.5,95.0,9.0,5.0,+Z,46,P1178_Rear_drive_trunk_lid.stl
+P1179,Rear drive trunk channel,-129.5,205.0,11.5,95.0,9.0,5.0,-Z,46,P1179_Rear_drive_trunk_channel.stl
+P1180,Left motor trunk lid,128.0,-211.0,27.75,54.0,9.0,4.5,+Z,46,P1180_Left_motor_trunk_lid.stl
+P1181,Left motor trunk channel,128.0,-211.0,32.25,54.0,9.0,4.5,-Z,46,P1181_Left_motor_trunk_channel.stl
+P1182,Left motor trunk lid,48.0,-211.0,27.75,54.0,9.0,4.5,+Z,46,P1182_Left_motor_trunk_lid.stl
+P1183,Left motor trunk channel,48.0,-211.0,32.25,54.0,9.0,4.5,-Z,46,P1183_Left_motor_trunk_channel.stl
+P1184,Left motor trunk lid,-40.0,-211.0,27.75,54.0,9.0,4.5,+Z,46,P1184_Left_motor_trunk_lid.stl
+P1185,Left motor trunk channel,-40.0,-211.0,32.25,54.0,9.0,4.5,-Z,46,P1185_Left_motor_trunk_channel.stl
+P1186,Left motor trunk lid,-128.0,-211.0,27.75,54.0,9.0,4.5,+Z,46,P1186_Left_motor_trunk_lid.stl
+P1187,Left motor trunk channel,-128.0,-211.0,32.25,54.0,9.0,4.5,-Z,46,P1187_Left_motor_trunk_channel.stl
+P1188,Toolhead trunk transition boot,-141.0,30.3,6.5,20.0,28.0,15.0,+X,46,P1188_Toolhead_trunk_transition_boot.stl
+P1189,Rear lift harness lid,127.0,190.0,13.15,64.0,11.6,5.7,+Z,46,P1189_Rear_lift_harness_lid.stl
+P1190,Rear lift harness channel,127.0,190.0,18.85,64.0,11.6,5.7,-Z,46,P1190_Rear_lift_harness_channel.stl
+P1191,Rear lift harness lid,34.5,190.0,13.15,105.0,11.6,5.7,+Z,46,P1191_Rear_lift_harness_lid.stl
+P1192,Rear lift harness channel,34.5,190.0,18.85,105.0,11.6,5.7,-Z,46,P1192_Rear_lift_harness_channel.stl
+P1193,Rear lift harness lid,-67.0,190.0,13.15,56.0,11.6,5.7,+Z,46,P1193_Rear_lift_harness_lid.stl
+P1194,Rear lift harness channel,-67.0,190.0,18.85,56.0,11.6,5.7,-Z,46,P1194_Rear_lift_harness_channel.stl
+P0793,Hatch nut keeper right front,164.0,-219.5,0.8,14.0,11.0,5.6,-Z,50,P0793_Hatch_nut_keeper_right_front.stl
+P0797,Hatch nut keeper centre front,0.0,-219.5,0.8,14.0,11.0,5.6,-Z,50,P0797_Hatch_nut_keeper_centre_front.stl
+P0801,Hatch nut keeper left front,-164.0,-219.5,0.8,14.0,11.0,5.6,-Z,50,P0801_Hatch_nut_keeper_left_front.stl
+P0805,Hatch nut keeper right rear,164.0,219.5,0.8,14.0,11.0,5.6,-Z,50,P0805_Hatch_nut_keeper_right_rear.stl
+P0809,Hatch nut keeper centre rear,0.0,219.5,0.8,14.0,11.0,5.6,-Z,50,P0809_Hatch_nut_keeper_centre_rear.stl
+P0813,Hatch nut keeper left rear,-164.0,219.5,0.8,14.0,11.0,5.6,-Z,50,P0813_Hatch_nut_keeper_left_rear.stl
+P1210,Lower panel hook,197.5,-240.0,20.5,21.0,14.0,57.0,+Y,53,P1210_Lower_panel_hook.stl
+P1211,Lower panel hook,-197.5,-240.0,20.5,21.0,14.0,57.0,-Y,53,P1211_Lower_panel_hook.stl
+P1212,Lower panel hook,197.5,240.0,20.5,21.0,14.0,57.0,+Y,53,P1212_Lower_panel_hook.stl
+P1213,Lower panel hook,-197.5,240.0,20.5,21.0,14.0,57.0,-Y,53,P1213_Lower_panel_hook.stl
+P0778,Side skirt left front,-268.5,-114.9,32.1,7.0,228.2,71.8,+X,59,P0778_Side_skirt_left_front.stl
+P0779,Side skirt left rear,-268.5,114.9,32.1,7.0,228.2,71.8,+X,59,P0779_Side_skirt_left_rear.stl
+P0780,Cross skirt right front,122.4,-253.5,32.1,244.2,7.0,71.8,+Y,59,P0780_Cross_skirt_right_front.stl
+P0781,Cross skirt left front,-122.4,-253.5,32.1,244.2,7.0,71.8,+Y,59,P0781_Cross_skirt_left_front.stl
+P0782,Side skirt right rear,268.5,114.9,32.1,7.0,228.2,71.8,-X,59,P0782_Side_skirt_right_rear.stl
+P0783,Side skirt right front,268.5,-114.9,32.1,7.0,228.2,71.8,-X,59,P0783_Side_skirt_right_front.stl

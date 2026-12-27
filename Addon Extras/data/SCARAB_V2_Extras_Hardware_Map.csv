@@ -1,0 +1,133 @@
+﻿Assembly,CAD item,Hardware,Centre X,Centre Y,Centre Z,Head side,Assembly reference,Kit page,Use
+Deck ledges,706,M5 hammer nut - base,247.5,-167.0,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,709,M5 hammer nut - base,185.0,-232.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,712,M5 hammer nut - base,-247.5,-167.0,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,715,M5 hammer nut - base,-185.0,-232.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,718,M5 hammer nut - base,247.5,167.0,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,721,M5 hammer nut - base,185.0,232.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,724,M5 hammer nut - base,-247.5,167.0,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,727,M5 hammer nut - base,-185.0,232.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,707,M5 x 12 BHCS - base,242.625,-167.0,59.0,-X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,710,M5 x 12 BHCS - base,185.0,-227.625,59.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,713,M5 x 12 BHCS - base,-242.625,-167.0,59.0,+X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,716,M5 x 12 BHCS - base,-185.0,-227.625,59.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,719,M5 x 12 BHCS - base,242.625,167.0,59.0,-X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,722,M5 x 12 BHCS - base,185.0,227.625,59.0,-Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,725,M5 x 12 BHCS - base,-242.625,167.0,59.0,+X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+Deck ledges,728,M5 x 12 BHCS - base,-185.0,227.625,59.0,-Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",11,
+DIN rails,835,M5 hammer nut,89.0,-232.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",14,Before rail and deck
+DIN rails,838,M5 hammer nut,89.0,232.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",14,Before rail and deck
+DIN rails,861,M5 hammer nut,-89.0,-232.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",14,Before rail and deck
+DIN rails,864,M5 hammer nut,-89.0,232.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",14,Before rail and deck
+DIN rails,836,M5 x 12 BHCS,89.0,-227.625,59.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",14,Before rail and deck
+DIN rails,839,M5 x 12 BHCS,89.0,227.625,59.0,-Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",14,Before rail and deck
+DIN rails,862,M5 x 12 BHCS,-89.0,-227.625,59.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",14,Before rail and deck
+DIN rails,865,M5 x 12 BHCS,-89.0,227.625,59.0,-Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",14,Before rail and deck
+DIN rails,851,M5 hammer nut,89.0,50.0,61.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,855,M5 hammer nut,89.0,200.0,61.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,877,M5 hammer nut,-89.0,50.0,61.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,881,M5 hammer nut,-89.0,200.0,61.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,848,M5 plain washer,89.0,50.0,69.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,850,M5 plain washer,89.0,50.0,64.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,852,M5 plain washer,89.0,200.0,69.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,854,M5 plain washer,89.0,200.0,64.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,874,M5 plain washer,-89.0,50.0,69.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,876,M5 plain washer,-89.0,50.0,64.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,878,M5 plain washer,-89.0,200.0,69.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,880,M5 plain washer,-89.0,200.0,64.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,849,M5 x 10 BHCS,89.0,50.0,65.875,+Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,853,M5 x 10 BHCS,89.0,200.0,65.875,+Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,875,M5 x 10 BHCS,-89.0,50.0,65.875,+Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,879,M5 x 10 BHCS,-89.0,200.0,65.875,+Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",20,
+DIN rails,843,M5 hammer nut,89.0,-205.0,59.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,847,M5 hammer nut,89.0,-60.0,59.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,869,M5 hammer nut,-89.0,-205.0,59.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,873,M5 hammer nut,-89.0,-60.0,59.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,840,M5 plain washer,89.0,-205.0,69.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,842,M5 plain washer,89.0,-205.0,64.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,844,M5 plain washer,89.0,-60.0,69.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,846,M5 plain washer,89.0,-60.0,64.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,866,M5 plain washer,-89.0,-205.0,69.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,868,M5 plain washer,-89.0,-205.0,64.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,870,M5 plain washer,-89.0,-60.0,69.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,872,M5 plain washer,-89.0,-60.0,64.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,841,M5 x 12 BHCS,89.0,-205.0,64.875,+Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,845,M5 x 12 BHCS,89.0,-60.0,64.875,+Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,867,M5 x 12 BHCS,-89.0,-205.0,64.875,+Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+DIN rails,871,M5 x 12 BHCS,-89.0,-60.0,64.875,+Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",23,
+Chain,1108,M5 hammer nut,109.0,117.5,230.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",34,
+Chain,1110,M5 hammer nut,145.0,117.5,230.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",34,
+Chain,1113,M5 hammer nut,255.0,232.5,260.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",34,
+Chain,1115,M5 hammer nut,255.0,232.5,286.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",34,
+Chain,1109,M5 x 12 BHCS,109.0,122.375,230.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",34,
+Chain,1111,M5 x 12 BHCS,145.0,122.375,230.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",34,
+Chain,1114,M5 x 12 BHCS,255.0,227.625,260.0,-Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",34,
+Chain,1116,M5 x 12 BHCS,255.0,227.625,286.0,-Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",34,
+Loom,1122,M5 hammer nut,-205.0,247.5,530.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",40,
+Loom,1123,M5 x 12 BHCS,-205.0,252.375,530.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",40,
+Bay fans,1075,M3 locknut,97.0,227.0,7.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",43,Pre-fit both fans to P0785
+Bay fans,1077,M3 locknut,65.0,227.0,39.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",43,Pre-fit both fans to P0785
+Bay fans,1079,M3 locknut,47.0,227.0,7.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",43,Pre-fit both fans to P0785
+Bay fans,1081,M3 locknut,15.0,227.0,39.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",43,Pre-fit both fans to P0785
+Bay fans,1074,M3 x 30 button,97.0,240.225,7.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",43,Pre-fit both fans to P0785
+Bay fans,1076,M3 x 30 button,65.0,240.225,39.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",43,Pre-fit both fans to P0785
+Bay fans,1078,M3 x 30 button,47.0,240.225,7.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",43,Pre-fit both fans to P0785
+Bay fans,1080,M3 x 30 button,15.0,240.225,39.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",43,Pre-fit both fans to P0785
+Hatch,792,M5 hammer nut,164.0,-219.5,0.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,796,M5 hammer nut,0.0,-219.5,0.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,800,M5 hammer nut,-164.0,-219.5,0.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,804,M5 hammer nut,164.0,219.5,0.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,808,M5 hammer nut,0.0,219.5,0.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,812,M5 hammer nut,-164.0,219.5,0.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,791,M5 plain washer,164.0,-219.5,-6.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,795,M5 plain washer,0.0,-219.5,-6.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,799,M5 plain washer,-164.0,-219.5,-6.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,803,M5 plain washer,164.0,219.5,-6.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,807,M5 plain washer,0.0,219.5,-6.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,811,M5 plain washer,-164.0,219.5,-6.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,790,M5 x 10 BHCS,164.0,-219.5,-3.375,-Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,794,M5 x 10 BHCS,0.0,-219.5,-3.375,-Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,798,M5 x 10 BHCS,-164.0,-219.5,-3.375,-Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,802,M5 x 10 BHCS,164.0,219.5,-3.375,-Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,806,M5 x 10 BHCS,0.0,219.5,-3.375,-Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Hatch,810,M5 x 10 BHCS,-164.0,219.5,-3.375,-Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",50,Trial fit page 52. Use same sets for hatch on page 61.
+Lower panel hooks,1220,M5 hammer nut - base,196.0,-240.0,51.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",53,
+Lower panel hooks,1222,M5 hammer nut - base,-196.0,-240.0,51.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",53,
+Lower panel hooks,1224,M5 hammer nut - base,196.0,240.0,51.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",53,
+Lower panel hooks,1226,M5 hammer nut - base,-196.0,240.0,51.5,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",53,
+Lower panel hooks,1221,M5 x 12 BHCS - base,196.0,-240.0,46.625,-Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",53,
+Lower panel hooks,1223,M5 x 12 BHCS - base,-196.0,-240.0,46.625,-Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",53,
+Lower panel hooks,1225,M5 x 12 BHCS - base,196.0,240.0,46.625,-Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",53,
+Lower panel hooks,1227,M5 x 12 BHCS - base,-196.0,240.0,46.625,-Z,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",53,
+Skirts,730,M5 hammer nut - base,-262.5,-26.8,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,732,M5 hammer nut - base,-262.5,-204.0,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,734,M5 hammer nut - base,-262.5,26.8,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,736,M5 hammer nut - base,-262.5,204.0,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,738,M5 hammer nut - base,26.3,-247.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,740,M5 hammer nut - base,203.5,-247.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,742,M5 hammer nut - base,-26.3,-247.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,744,M5 hammer nut - base,-203.5,-247.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,746,M5 hammer nut - base,262.5,26.8,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,748,M5 hammer nut - base,262.5,204.0,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,750,M5 hammer nut - base,262.5,-26.8,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,752,M5 hammer nut - base,262.5,-204.0,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,754,M5 hammer nut - base,-26.3,247.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,756,M5 hammer nut - base,-203.5,247.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,758,M5 hammer nut - base,26.3,247.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,760,M5 hammer nut - base,203.5,247.5,59.0,,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,731,M5 x 12 BHCS - base,-267.375,-26.8,59.0,-X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,733,M5 x 12 BHCS - base,-267.375,-204.0,59.0,-X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,735,M5 x 12 BHCS - base,-267.375,26.8,59.0,-X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,737,M5 x 12 BHCS - base,-267.375,204.0,59.0,-X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,739,M5 x 12 BHCS - base,26.3,-252.375,59.0,-Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,741,M5 x 12 BHCS - base,203.5,-252.375,59.0,-Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,743,M5 x 12 BHCS - base,-26.3,-252.375,59.0,-Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,745,M5 x 12 BHCS - base,-203.5,-252.375,59.0,-Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,747,M5 x 12 BHCS - base,267.375,26.8,59.0,+X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,749,M5 x 12 BHCS - base,267.375,204.0,59.0,+X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,751,M5 x 12 BHCS - base,267.375,-26.8,59.0,+X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,753,M5 x 12 BHCS - base,267.375,-204.0,59.0,+X,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,755,M5 x 12 BHCS - base,-26.3,252.375,59.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,757,M5 x 12 BHCS - base,-203.5,252.375,59.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,759,M5 x 12 BHCS - base,26.3,252.375,59.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,
+Skirts,761,M5 x 12 BHCS - base,203.5,252.375,59.0,+Y,"Frame centre XY, post bottom Z45. Bed beam Z230, nozzle XY 0/-10",59,

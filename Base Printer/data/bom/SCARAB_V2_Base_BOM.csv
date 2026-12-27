@@ -1,0 +1,51 @@
+﻿Category,Description,Required,R1 stock incl spares,Remaining,Notes
+Fasteners / M2,M2 × 8 socket cap (SHCS),4,6,2,Endstops 4
+Fasteners / M3,"M3 × 40 socket cap (SHCS), full thread",3,5,2,Afterburner 3
+Fasteners / M3,M3 × 20 socket cap (SHCS),13,17,4,Z guide supports 4 / XY joints 8 / Afterburner 1
+Fasteners / M3,M3 × 16 socket cap (SHCS),26,29,3,Z guide supports 4 / Bed guides 8 / Afterburner 14. Bench-load two carriage screws on page 94 before joining the duct.
+Fasteners / M3,M3 × 8 socket cap (SHCS),3,5,2,Afterburner 3
+Fasteners / M3,M3 × 30 button head (BHCS),7,15,8,Afterburner 5 / XY supports 2
+Fasteners / M3,M3 × 12 button head (BHCS),32,33,1,Z drive supports 8 / Glass locators 4 / T8 flanges 8 (4 per saddle through brass into tapped ABS) / Afterburner 6 / XY supports 6
+Fasteners / M3,"M3 hex nut, 5.5 mm across flats",28,29,1,Z guide supports 8 / Bed guides 8 / XY joints 8 / Afterburner 4. The Afterburner count includes two plain nuts for the probe adjuster on pages 91-92.
+Fasteners / M3,"M3 locknut, 5.5 mm across flats",2,10,8,XY supports 2. Reserve 4 for optional bay fans. Neither T8 flange uses locknuts.
+Fasteners / M3,"M3 hammer T-nut, 2020 slot 6",4,6,2,Glass locators 4
+Fasteners / M3,M3 plain flat washer,4,6,2,"X shaft clamps 4, one per front-entry screw. Keep the four Y cap screws without washers."
+Fasteners / M3,"M3 heat-set insert, Ø4.5 × 4 mm",27,30,3,Afterburner 27. P0595 uses eight from the rear and two from the lower front. Page 89 shows all 27 positions. No inserts in the T8 mounts.
+Fasteners / M5,M5 × 35 button head (BHCS),4,6,2,XY joints 4
+Fasteners / M5,M5 × 25 button head (BHCS),4,6,2,Front idlers 4
+Fasteners / M5,M5 × 12 button head (BHCS),44,87,43,Z guide supports 8 / Z drive supports 8 / XY supports 16 / Feet 12
+Fasteners / M5,M5 × 10 button head (BHCS),76,87,11,Frame corners 48 / Z guide supports 8 / Bed frame 8 / Bed guides 8 / T8 saddles 4
+Fasteners / M5,"M5 hex nut, 8 mm across flats",8,10,2,XY joints 4 / Front idlers 4
+Fasteners / M5,"M5 hammer T-nut, 2020 slot 6",120,174,54,Frame corners 48 / Z guide supports 16 / Z drive supports 8 / Bed frame 8 / Bed guides 8 / T8 saddles 4 / XY supports 16 / Feet 12
+Fasteners / M5,M5 plain flat washer,56,119,63,Frame corners 48 / Bed frame 8
+Frame,"2020 slot 6 extrusion, 2000 mm",3,3,0,One bar 4 x 490. Two bars each 495 + 460 + 460 + 320 + 240.
+Frame,"2020 slot 6 extrusion, 1000 mm",1,1,0,2 x 495. Check actual length and saw kerf before cutting.
+Frame,"Cast corner, 20 x 20 x 17",28,30,2,"Flat back, key access, 4 mm legs. 24 frame and 4 bed."
+Frame,Rubber foot Ø20/17 x 10,4,6,2,"M5 recess, 4 mm floor."
+Motion,Ø8 x 400 hardened smooth shaft,8,8,0,"X 2, Y 2, Z 4. Deburr only."
+Motion,LM8UU 8 x 15 x 24,5,5,0,"2 upper X, 1 lower X, 1 per Y joint."
+Motion,LM8LUU 8 x 15 x 45,4,4,0,Z only.
+Motion,Tr8x8 RH 400 lead screw,2,2,0,"Ø8, four starts, 2 pitch. No machining."
+Motion,Spring anti-backlash Tr8x8 nut set,2,2,0,"Ø22 × 4 flange, four Ø3.5 holes on 16 mm PCD, Ø10.3 barrel, Ø14 keyed follower. Modelled spring Ø12.86. Check free travel with 4 screws per nut. See pages 40–45 and 58."
+Motion,608-2Z 8 x 22 x 7,2,2,0,Free slip over actual screw tip.
+Motion,"Rigid coupling 5 to 8 x 25, OD14",2,2,0,Includes set screws. No ball.
+Motion,"GT2 20T drive, 5 bore, 6 belt",2,2,0,Two locking screws each.
+Motion,"GT2 20T idler, 5 bore",6,6,0,"8.5 stack, Ø16 flange, 6.5 barrel."
+Motion,"GT2 smooth idler, 5 bore",2,2,0,"8.5 stack, Ø16 flange, Ø12 barrel."
+Motion,"GT2 6 mm open belt, 5 m roll",1,1,0,Cut two 2 m blanks. Check the full stroke and tracking before trimming. Keep the 1 m balance.
+Motors,XY NEMA17 42 x 40,2,2,0,"1.8 degree, Ø5 x 20 D shaft, 31 square."
+Motors,Z NEMA17 42 x 40,2,2,0,"Ø5 x 20, Ø22 pilot, 31 square. Confirm axial capacity under actual bed load."
+Motors,Clockwork 1 NEMA17 42 x 40,1,,,"Full-size. Check 31 square, Ø5 x 20 D shaft, 17T mesh, plug and bridge clearance. R1 short motor excluded from stock."
+Bed,Unheated glass 310 x 310 x 4 mm,1,,,"Flat plate, smooth finished edges, no holes. Check actual corners in P1200 to P1203."
+Bed,Compliant pad 10 x 10 x 2 mm,4,,,Equal seated thickness including adhesive. One per locator. No screws through glass.
+Toolhead,Clockwork 1 BMG set,1,1,0,"50T with 5 x 28 shaft, 17T and both locks, hobs, two MR85, 3 x 20 pin, two K3x5x7, thumb screw and spring."
+Toolhead,Ender 3 MK8 red kit,1,1,0,"53 top to tip, 14 hole pitch, 4 below top. Include heater, sensor, sock and internal Ø4/2 PTFE, cut guide to actual fit (22 nominal)."
+Toolhead,4010 axial fan,1,1,0,40 x 40 x 10.
+Toolhead,Afterburner 4020 split blower,1,1,0,Check free wheel before tightening.
+Toolhead,3D Touch Pro,1,1,0,"Approx 18 pitch, 26.2 ears. Check real stroke."
+Homing,D2F-01 microswitch without lever,2,2,0,"Bare switch, direct button, straight terminals, 6.5 mm hole pitch. One each for X and Y. Use COM and NC. Exclude lever and PCB modules."
+Supplies,Split braid and thin flat lacing cord,1,,,One set. Match 11.6 mm outside sleeve and 25 mm modelled neck. External loom length depends on later installation.
+Supplies,"ABS 1.75 mm, 1 kg",2,,,1060.75 g including brims. Share both spools with extras. Reserve 50 mm for the fan hinge.
+Supplies,Lubricants,1,,,Bearing lubricant and compatible T8 grease.
+Tools,M3 × 0.5 hand tap and guide,1,,,Reusable set for P0397 and P0398. Tap 4 pilots per saddle from the flat brass seat. Excluded from installed fastener totals.
+Tools,2.5 mm ball-end hex key,1,,,Reusable. Slim shaft for the two upper M3 × 16 MK8 mounting screws. Check the drive fits your screw heads. See page 97.
